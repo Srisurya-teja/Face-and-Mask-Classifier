@@ -29,7 +29,7 @@ Only the two heads are trained — the backbone is never modified. This keeps tr
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.10
 - CUDA-capable GPU (recommended for training; inference runs on CPU)
 - InsightFace `buffalo_s` model pack at `~/.insightface/models/buffalo_s/w600k_mbf.onnx`
 
